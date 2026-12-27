@@ -1,15 +1,17 @@
 # Gustavo Alexander-Russo
 
 Independent developer. I build small, local-first tools for macOS that let an
-AI assistant work with your own files and mail, without anything leaving your Mac.
+AI assistant work with your own files and mail. Where a tool connects to a server,
+its page says which one and when.
 
 ## Projects
 
 | Project | What it does | Status |
 |---|---|---|
-| [Tresorit Files](https://github.com/galexanderusso/tresorit-files) | Connector between Claude and the Tresorit folder synced on your Mac | Pre-release |
-| Mail Files | Connector between Claude and Apple Mail | Coming soon |
-| Rust Data Search | Local search engine behind both, with a menu-bar watcher | Coming soon |
+| [Tresorit Files](https://github.com/galexanderusso/tresorit-files) | Connector between Claude and the Tresorit folder synced on your Mac | Released |
+| [Mac Files](https://github.com/galexanderusso/mac-files) | Connector between Claude and the everyday folders on your Mac, with iCloud Drive and Box Drive | Released |
+| [Mail Files](https://github.com/galexanderusso/mail-files) | Connector between Claude and Apple Mail. It cannot send mail | Released |
+| [Rust Data Search](https://github.com/galexanderusso/rust-data-search) | Local search across Tresorit documents, Apple Mail and Box files, with a menu-bar watcher | Released |
 
 ## Verify what I publish
 
