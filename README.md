@@ -6,13 +6,34 @@ its page says which one and when.
 
 ## Projects
 
-| Project | What it does | Status |
-|---|---|---|
-| [Tresorit Files](https://github.com/galexanderusso/tresorit-files) | Connector between Claude and the Tresorit folder synced on your Mac | Released |
-| [Mac Files](https://github.com/galexanderusso/mac-files) | Connector between Claude and the everyday folders on your Mac, with iCloud Drive and Box Drive | Released |
-| [Mail Files](https://github.com/galexanderusso/mail-files) | Connector between Claude and Apple Mail. It cannot send mail | Released |
-| [Rust Data Search](https://github.com/galexanderusso/rust-data-search) | Local search across Tresorit documents, Apple Mail and Box files, with a menu-bar watcher | Released |
-| [Gemini Advisor](https://github.com/galexanderusso/gemini-advisor) | Lets Claude ask Google's Gemini models for a second opinion, through your own paid API key. Sends your question and documents to Google | Released |
+<table>
+<tr><th width="180">Project</th><th>What it does</th><th>Status</th></tr>
+<tr>
+<td><a href="https://github.com/galexanderusso/tresorit-files"><img src="icons/tresorit-files.png" width="28" height="28" align="absmiddle" alt="">&nbsp;Tresorit&nbsp;Files</a></td>
+<td>Connector between Claude and the Tresorit folder synced on your Mac</td>
+<td>Released</td>
+</tr>
+<tr>
+<td><a href="https://github.com/galexanderusso/mac-files"><img src="icons/mac-files.png" width="28" height="28" align="absmiddle" alt="">&nbsp;Mac&nbsp;Files</a></td>
+<td>Connector between Claude and the everyday folders on your Mac, with iCloud Drive and Box Drive</td>
+<td>Released</td>
+</tr>
+<tr>
+<td><a href="https://github.com/galexanderusso/mail-files"><img src="icons/mail-files.png" width="28" height="28" align="absmiddle" alt="">&nbsp;Mail&nbsp;Files</a></td>
+<td>Connector between Claude and Apple Mail. It cannot send mail</td>
+<td>Released</td>
+</tr>
+<tr>
+<td><a href="https://github.com/galexanderusso/rust-data-search"><img src="icons/rust-data-search.png" width="28" height="28" align="absmiddle" alt="">&nbsp;Rust&nbsp;Data&nbsp;Search</a></td>
+<td>Local search across Tresorit documents, Apple Mail and Box files, with a menu-bar watcher</td>
+<td>Released</td>
+</tr>
+<tr>
+<td><a href="https://github.com/galexanderusso/gemini-advisor"><img src="icons/gemini-advisor.png" width="28" height="28" align="absmiddle" alt="">&nbsp;Gemini&nbsp;Advisor</a></td>
+<td>Lets Claude ask Google's Gemini models for a second opinion, through your own paid API key. Sends your question and documents to Google</td>
+<td>Released</td>
+</tr>
+</table>
 
 ## Verify what I publish
 
