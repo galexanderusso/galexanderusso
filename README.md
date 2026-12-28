@@ -12,6 +12,7 @@ its page says which one and when.
 | [Mac Files](https://github.com/galexanderusso/mac-files) | Connector between Claude and the everyday folders on your Mac, with iCloud Drive and Box Drive | Released |
 | [Mail Files](https://github.com/galexanderusso/mail-files) | Connector between Claude and Apple Mail. It cannot send mail | Released |
 | [Rust Data Search](https://github.com/galexanderusso/rust-data-search) | Local search across Tresorit documents, Apple Mail and Box files, with a menu-bar watcher | Released |
+| [Gemini Advisor](https://github.com/galexanderusso/gemini-advisor) | Lets Claude ask Google's Gemini models for a second opinion, through your own paid API key. Sends your question and documents to Google | Released |
 
 ## Verify what I publish
 
